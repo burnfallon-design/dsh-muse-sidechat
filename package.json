@@ -1,0 +1,56 @@
+{
+  "name": "dsh-muse-sidechat",
+  "version": "0.1.0",
+  "description": "Muse-style side chats for DeepSeek Harness: a global side-chat drawer with blank or context-forked chats, search, pins, rename, archive, and side-by-side right-sidebar chats.",
+  "type": "module",
+  "license": "MIT",
+  "author": "burnfallon-design",
+  "homepage": "https://github.com/burnfallon-design/dsh-muse-sidechat#readme",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/burnfallon-design/dsh-muse-sidechat.git"
+  },
+  "bugs": {
+    "url": "https://github.com/burnfallon-design/dsh-muse-sidechat/issues"
+  },
+  "keywords": [
+    "deepseek-harness",
+    "dsh-plugin",
+    "dsh-bundle",
+    "side-chat",
+    "sidebar",
+    "ui"
+  ],
+  "exports": {
+    ".": "./index.js",
+    "./client": "./client.js",
+    "./locale/*.json": "./locale/*.json",
+    "./icon": "./icon.svg"
+  },
+  "files": [
+    "index.js",
+    "client.js",
+    "cordis.patch.yml",
+    "locale/*.json",
+    "icon.svg",
+    "assets/icon-180.png",
+    "README.md"
+  ],
+  "dsh": {
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    },
+    "client": {
+      "platform": "web",
+      "immediately": true,
+      "inject": [
+        "@deepseek-ai/dsh-client-ui-conversation",
+        "@deepseek-ai/dsh-client-ui-sidebar-right",
+        "@deepseek-ai/dsh-client-locale"
+      ]
+    }
+  },
+  "engines": {
+    "dsh": "^0.3.0-rc.4"
+  }
+}
