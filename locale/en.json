@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "Muse side chat",
+    "description": "Muse-style side chats beside the main conversation. Click Side chats at the foot of the left sidebar (or Side chat in the composer) to open a global list: start a blank side chat, fork the current conversation with its context, search, pin, rename and archive. Open one to chat in a tab in the right sidebar while the main conversation stays visible. Side-chat turns stay out of the main history while workspace, model and permissions are shared."
+  }
+}
